@@ -1,4 +1,4 @@
-package Service;
+package toDoList.Service;
 
 import java.util.List;
 import org.springframework.stereotype.Service;
