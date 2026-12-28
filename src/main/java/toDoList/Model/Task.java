@@ -1,4 +1,4 @@
-package Model;
+package toDoList.Model;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
